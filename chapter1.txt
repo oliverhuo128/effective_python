@@ -12,3 +12,4 @@ python -m black example.py
 
 6. Always surround single-element tuples with brackets
 
+7. Consider Conditional Expressions for Simple Inline Logic
