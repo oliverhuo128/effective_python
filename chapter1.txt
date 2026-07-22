@@ -1,0 +1,14 @@
+Item 1: know which version of python you are using
+
+2. Follow the pep 8 style guide
+pip install black
+python -m black example.py
+
+3. Never expect python to detect errors at compile time
+
+4. Write helper functions instead of complex expressions
+
+5. Prefer Multiple-Assignment Unpacking over Indexing
+
+6. Always surround single-element tuples with brackets
+
